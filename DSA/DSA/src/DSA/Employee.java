@@ -7,6 +7,8 @@ public class Employee {
 		this.empid=empid;
 		this.empname=empname;
 	}
+	public Employee(String empName2, int empSal, String empAdd, String empMail) {
+	}
 	public static void main(String[] args) {
 		Employee emp1=new Employee(121,"devaseena");
 		Employee emp2=new Employee(122,"deva");
